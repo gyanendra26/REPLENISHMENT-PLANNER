@@ -72,4 +72,4 @@ df.to_csv('assignment_data_output.csv', index=False)
 conn = sqlite3.connect('replenishment.db')
 df.to_sql('replenishment_data', conn, if_exists='replace', index=False)
 conn.close()
-print("Execution complete! Outputs generated successfully.")
+
