@@ -1,5 +1,4 @@
 # Google Colab Notebook Link: https://colab.research.google.com/drive/1tQWkVrnmNqldSWHVKvHSFLney9NTok08#scrollTo=CvX71nSLedTw
-# AI use is expected. Focus is on our ability to iterate fast by using this tool as an enabler.
 
 import pandas as pd
 import numpy as np
